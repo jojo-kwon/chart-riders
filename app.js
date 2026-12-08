@@ -267,6 +267,7 @@ function showModal(title,message,button,fn){
  $('modalTitle').textContent=t(title);
  $('modalMessage').textContent=t(message);
  $('advance').textContent=t(button);
+    const rn=$('ratingNote');if(rn)rn.hidden=title!=='ready';
  G.modalAction=fn;$('overlay').classList.remove('hide');
  setTimeout(()=>$('advance').focus({preventScroll:true}),30);
 }
