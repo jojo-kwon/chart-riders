@@ -237,3 +237,23 @@ body.show-result .game{display:none}
  .cards{min-height:120px}.card-fan{min-height:90px}
  .store{height:46px}.share-btn,.ghost{min-height:42px}
 }
+
+/* ---------- v3.9.1: store button is the main CTA (flat, no glow), share is secondary ---------- */
+.store{height:auto;min-height:clamp(56px,7.8vh,64px);padding:8px 16px;border-radius:14px;background:#f2b743;color:#17130a;box-shadow:none}
+.store:hover{filter:brightness(1.05)}
+.store-text{gap:2px;min-width:0}
+.store-text small{font-size:12px;font-weight:700;opacity:.75;white-space:normal;line-height:1.2}
+.store-text b{font-size:clamp(18px,4.6vw,21px);font-weight:900;letter-spacing:-.3px}
+.store-buttons:not(.single) .store-text small{font-size:10px}
+.share-btn.secondary{background:transparent;color:#f2d58a;border:1px solid rgba(242,183,67,.5);box-shadow:none}
+.share-btn.secondary::after{display:none}
+
+/* v3.9.3: store CTA sits right under the round chart; flashing highlight */
+.download-top .store{position:relative;overflow:hidden;isolation:isolate;animation:cta-pulse 1.6s ease-in-out infinite}
+.download-top .store::after{content:'';position:absolute;top:-20%;bottom:-20%;left:-70%;width:45%;z-index:-1;
+ background:linear-gradient(100deg,transparent 0%,rgba(255,255,255,.85) 50%,transparent 100%);transform:skewX(-20deg);
+ animation:cta-flash 1.6s ease-in-out infinite;pointer-events:none}
+.download-top .store>*{position:relative;z-index:1}
+@keyframes cta-flash{0%{left:-70%}55%,100%{left:130%}}
+@keyframes cta-pulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(242,183,67,.0)}50%{transform:scale(1.025);box-shadow:0 0 0 6px rgba(242,183,67,.28),0 0 22px rgba(242,183,67,.55)}}
+@media (prefers-reduced-motion:reduce){.download-top .store,.download-top .store::after{animation:none}}

@@ -130,3 +130,16 @@ window.CHART_RIDERS_I18N = {
  const EP={"ko": {"0": "파산으로 자유를 얻은 조난자", "4": "후진으로 깨달은 구도자", "8": "틀린 채로 완성된 사상가", "12": "종말을 예약 취소한 예언가", "16": "침묵에 기립박수 받은 지휘자", "20": "해탈하고 예민해진 초월자", "24": "무한에 질려버린 절대자", "25": "그냥 고양이"}, "en": {"0": "Bankrupt, but Finally Free", "4": "Seeker Enlightened in Reverse", "8": "Philosopher, Perfectly Wrong", "12": "Prophet Who Cancelled Doomsday", "16": "Conductor of a Standing Ovation for Silence", "20": "Transcendent, Enlightened and Irritable", "24": "Deity Bored of Infinity", "25": "Just a Cat"}, "ja": {"0": "破産して身軽になった漂流者", "4": "バックで悟った求道者", "8": "間違ったまま完成した思想家", "12": "終末をドタキャンした預言者", "16": "無音で満場総立ちの指揮者", "20": "悟ったのに機嫌が悪い超越者", "24": "無限に飽きた神", "25": "ただの猫"}, "fr": {"0": "Naufragé, ruiné donc libre", "4": "Quêteur illuminé en marche arrière", "8": "Penseur parfaitement dans le faux", "12": "Prophète qui annule l’Apocalypse", "16": "Maestro ovationné pour son silence", "20": "Éveillé, mais pas de bonne humeur", "24": "Dieu blasé de l’infini", "25": "Juste un chat"}, "zh": {"0": "破產後自由的流浪者", "4": "倒車時頓悟的求道者", "8": "錯得很完整的思想家", "12": "取消世界末日預約的先知", "16": "用沉默贏得滿堂彩的指揮家", "20": "開悟後脾氣更差的超越者", "24": "對無限感到無聊的神", "25": "就只是貓"}, "es": {"0": "Náufrago libre por bancarrota", "4": "Buscador iluminado marcha atrás", "8": "Filósofo perfectamente equivocado", "12": "Profeta que cancela el apocalipsis", "16": "Maestro ovacionado por el silencio", "20": "Iluminado, pero de mal humor", "24": "Dios aburrido del infinito", "25": "Solo un gato"}};
  for(const k in C){Object.assign(window.CHART_RIDERS_I18N[k],C[k]);window.CHART_RIDERS_I18N[k].epithets=EP[k];}
 })();
+
+// v3.9 app-install push: IQ + card collection, store button is the main call to action.
+(function(){
+ const S={
+  en:{cardTitle:'Collect your Trading Card in the app',cardSub:'Finish 10 rounds → your Trading IQ + 1 of 26 tier cards',storeLead:'Test your day-trading IQ on the world\'s markets',storeCta:'Collect tier cards'},
+  ko:{cardTitle:'앱에서 모으는 트레이딩 카드',cardSub:'10판 완주 → 내 매매 IQ 공개 + 26종 티어 카드 수집',storeLead:'전세계 증시를 무대로 내 단타 IQ 테스트',storeCta:'티어 카드 수집하기'},
+  ja:{cardTitle:'アプリで集めるトレーディングカード',cardSub:'10ラウンド完走 → トレードIQ公開 + 全26種のカード',storeLead:'世界の株式市場を舞台にデイトレIQをテスト',storeCta:'ティアカードを集める'},
+  fr:{cardTitle:'Collectionnez votre carte dans l’app',cardSub:'10 manches → votre QI trading + 1 carte sur 26',storeLead:'Les marchés mondiaux pour terrain : testez votre QI de day trading',storeCta:'Collectionnez les cartes'},
+  es:{cardTitle:'Colecciona tu carta en la app',cardSub:'Completa 10 rondas → tu IQ de trading + 1 de 26 cartas',storeLead:'Los mercados del mundo como escenario: pon a prueba tu IQ de day trading',storeCta:'Colecciona cartas de nivel'},
+  zh:{cardTitle:'在 App 收集你的交易卡',cardSub:'完成 10 回合 → 公開交易 IQ + 26 種段位卡',storeLead:'以全球股市為舞台，測試你的當沖 IQ',storeCta:'收集段位卡'}
+ };
+ for(const k in S)Object.assign(window.CHART_RIDERS_I18N[k],S[k]);
+})();
